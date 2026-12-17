@@ -11,6 +11,7 @@
 </p>
 
 <p>
+  <a href="https://cut-flow-studio.netlify.app"><img src="https://img.shields.io/badge/Live_Website-cut--flow--studio.netlify.app-ec4899?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Website"></a>
   <a href="#-dual-life-workflow-edit-for-fun-agents-run-the-factory"><img src="https://img.shields.io/badge/Architecture-Human_Fun_+_Agent_Factory-0f172a?style=for-the-badge" alt="Architecture"></a>
   <a href="docs/MCP_TOOLS_REFERENCE.md"><img src="https://img.shields.io/badge/MCP_Server-32_Native_Tools-06b6d4?style=for-the-badge" alt="32 MCP Tools"></a>
   <a href="docs/RUST_ARCHITECTURE.md"><img src="https://img.shields.io/badge/Core-Rust_48kHz_+_Tauri_v2-10b981?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Core"></a>
@@ -228,6 +229,7 @@ Explore other production AI automation, MCP, and systems repositories by [`@jold
 
 > Interested in **CutFlow Studio**, custom **Rust + FFmpeg content factories**, **MCP agent orchestration**, or private automation builds?
 >
+> <a href="https://cut-flow-studio.netlify.app"><img src="https://img.shields.io/badge/Visit-Official_Website-ec4899?style=for-the-badge&logo=netlify&logoColor=white" alt="Official Website"></a>
 > <a href="https://t.me/dmitry_vac"><img src="https://img.shields.io/badge/Message_on-Telegram-10b981?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 
 <div align="center">
