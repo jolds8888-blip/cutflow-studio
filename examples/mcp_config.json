@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cutflow": {
+      "command": "/usr/local/bin/cutflow",
+      "args": ["mcp"],
+      "env": {
+        "CUTFLOW_LANG": "en"
+      }
+    }
+  }
+}
